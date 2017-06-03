@@ -1,4 +1,4 @@
-移动光标
+# **移动光标**
 
 ctrl+b: 前移一个字符(backward)
 ctrl+f: 后移一个字符(forward)
