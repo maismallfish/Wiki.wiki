@@ -1,4 +1,4 @@
-# **移动光标**
+移动光标
 
 ctrl+b: 前移一个字符(backward)
 ctrl+f: 后移一个字符(forward)
@@ -7,7 +7,6 @@ alt+f: 后移一个单词
 ctrl+a: 移到行首（a是首字母）
 ctrl+e: 移到行尾（end）
 ctrl+x: 行首到当前光标替换
-
 编辑命令
 
 alt+.: 粘帖最后一次命令最后的参数（通常用于mkdir long-long-dir后, cd配合着alt+.）
